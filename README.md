@@ -4,10 +4,10 @@ Unity **2022.3 LTS** source project for a Meta Quest (Android / OpenXR) social-l
 
 ## Download the Android demo
 
-Open the repository's [Releases](../../releases) page and download `mooverse.apk`.
-This is a signed, sideloadable Android demo APK. It contains the sample login and lobby
-screens; it is not an OpenXR/VR build. For the Quest OpenXR source project, see the Unity
-build instructions below.
+Download [`mooverse.apk`](mooverse.apk) from the repository root. This is a signed,
+sideloadable Android demo APK. It contains the sample login and lobby screens; it is not
+an OpenXR/VR build. For the Quest OpenXR source project, see the Unity build instructions
+below.
 
 **Flow:** classic-style login UI → Join → mooVERSE splash → walkable Rec Center lobby.
 
